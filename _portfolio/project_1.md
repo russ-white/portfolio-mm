@@ -1,26 +1,36 @@
 ---
-title: "Project 1"
-excerpt: "Developed a website portfolio template for undergradute researchers."
+title: "Forestry Field Work"
+excerpt: "Water quality monitoring, forest inventory, surveying and more, in the Redwoods of the Santa Cruz Mountains."
 header:
-  image: /assets/images/unsplash-image-3_banner.jpg
-  teaser: /assets/images/unsplash-image-3_th.jpg
+  image: /assets/images/prj-1-bnr.jpg
+  teaser: /assets/images/prj-1-th.jpg
 sidebar:
   - title: "Role"
     image: http://placehold.it/350x250
     image_alt: "logo"
-    text: "Designer, Front-End Developer"
+    text: "Graduate student and research assistant"
   - title: "Responsibilities"
-    text: "Researched site themes and templates and customized for ease of use"
+    text: "Supervised undergaduate student field work, grant writing, data analysis and report synthesis"
 gallery:
-  - url: /assets/images/unsplash-gallery-image-1.jpg
-    image_path: assets/images/unsplash-gallery-image-1-th.jpg
+  - url: /assets/images/prj-1-g-1.jpg
+    image_path: /assets/images/prj-1-g-1.jpg
     alt: "placeholder image 1"
-  - url: /assets/images/unsplash-gallery-image-2.jpg
-    image_path: assets/images/unsplash-gallery-image-2-th.jpg
+  - url: /assets/images/prj-1-g-2.jpg
+    image_path: /assets/images/prj-1-g-2.jpg
     alt: "placeholder image 2"
-  - url: /assets/images/unsplash-gallery-image-3.jpg
-    image_path: assets/images/unsplash-gallery-image-3-th.jpg
+  - url: /assets/images/prj-1-g-3.jpg
+    image_path: /assets/images/prj-1-g-3.jpg
     alt: "placeholder image 3"
+  - url: /assets/images/prj-1-g-4.jpg
+    image_path: /assets/images/prj-1-g-4.jpg
+    alt: "placeholder image 4"
+  - url: /assets/images/prj-1-g-5.jpg
+    image_path: /assets/images/prj-1-g-5.jpg
+    alt: "placeholder image 5"
+  - url: /assets/images/prj-1-g-6.jpg
+    image_path: /assets/images/prj-1-g-6.jpg
+    alt: "placeholder image 6"
+    
 ---
 
 Project text includes a brief paragraph to describe your projecct to a general audience. Pictures of Goats section West Seattle Blog dingbat newspaper rubber cement Google+ newsroom cafe news.me rubber cement, Ushahidi Kindle Single syndicated Instagram HuffPo community mthomps, Mozilla iPhone app should isn't a business model curmudgeon Snarkmarket Tim Carmody production of innocence. The Gallery below shows some featured images
